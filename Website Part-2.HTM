@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Polar Bears</title>
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box} 
+    body{font-family:Arial,sans-serif;line-height:1.6;background:#eef7fb;color:#123}
+    header,section,footer{padding:50px 20px;max-width:1000px;margin:auto}
+    header{text-align:center;padding-top:70px}
+    h1,h2{margin-bottom:12px}
+    p{margin-bottom:14px}
+    .btn,a.card{display:inline-block;text-decoration:none}
+    .btn{background:#0b6fa4;color:#fff;padding:10px 18px;border-radius:8px}
+    .hero img,.section-img,.gallery img{width:100%;border-radius:14px}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+    .card{background:#fff;padding:16px;border-radius:14px;box-shadow:0 4px 14px rgba(0,0,0,.08);color:#123}
+    .links a{color:#0b6fa4;font-weight:bold}
+    .fact{background:#dff3ff;padding:16px;border-left:5px solid #0b6fa4;border-radius:10px;margin-top:10px}
+    footer{text-align:center;font-size:14px;color:#456}
+  </style>
+</head>
+<body>
+
+  <header class="hero">
+    <h1>Polar Bears</h1>
+    <p>The kings of the Arctic ice.</p>
+    <a href="#about" class="btn">Explore Polar Bears</a>
+    <br><br>
+    <img src="https://images.unsplash.com/photo-1589656966895-2f33e7653819?auto=format&fit=crop&w=1200&q=80" alt="Polar bear on snow">
+  </header>
+
+  <section id="about">
+    <h2>About Polar Bears</h2>
+    <p>Polar bears are large carnivores that live in the Arctic. They are powerful swimmers, expert hunters, and are perfectly built for icy environments.</p>
+    <img class="section-img" src="https://images.unsplash.com/photo-1579033385971-a7bc023a86b8?auto=format&fit=crop&w=1200&q=80" alt="Polar bear close view">
+  </section>
+
+  <section>
+    <h2>Where They Live</h2>
+    <p>Polar bears live across Arctic regions including Alaska, Canada, Greenland, Norway, and Russia. They depend on sea ice for hunting and traveling.</p>
+    <div class="fact" id="factBox">Polar bears spend much of their time on sea ice.</div>
+  </section>
+
+  <section>
+    <h2>What They Eat</h2>
+    <p>Polar bears mainly eat seals. Their strong sense of smell helps them detect prey from far away, even beneath the snow.</p>
+    <div class="grid">
+      <div class="card">
+        <h3>Main Diet</h3>
+        <p>Seals are their favorite food because they provide lots of fat and energy.</p>
+      </div>
+      <div class="card">
+        <h3>Strong Hunters</h3>
+        <p>They wait patiently near breathing holes in the ice to catch seals.</p>
+      </div>
+      <div class="card">
+        <h3>Excellent Swimmers</h3>
+        <p>They can swim long distances between ice sheets and coastlines.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Polar Bear Gallery</h2>
+    <div class="grid gallery">
+      <img src="https://images.unsplash.com/photo-1517783999520-f068d7431a60?auto=format&fit=crop&w=800&q=80" alt="Polar bear walking">
+      <img src="https://images.unsplash.com/photo-1606676539940-12768ce0e762?auto=format&fit=crop&w=800&q=80" alt="Polar bear in snow">
+      <img src="https://images.unsplash.com/photo-1546182990-dffeafbe841d?auto=format&fit=crop&w=800&q=80" alt="Polar bear resting">
+    </div>
+  </section>
+
+  <section class="links">
+    <h2>Learn More About Polar Bears</h2>
+    <div class="grid">
+      <a class="card" href="https://en.wikipedia.org/wiki/Polar_bear" target="_blank">Wikipedia</a>
+      <a class="card" href="https://www.worldwildlife.org/species/polar-bear" target="_blank">WWF</a>
+      <a class="card" href="https://kids.nationalgeographic.com/animals/mammals/facts/polar-bear" target="_blank">National Geographic Kids</a>
+      <a class="card" href="https://www.britannica.com/animal/polar-bear" target="_blank">Britannica</a>
+    </div>
+  </section>
+
+  <footer>
+    <p>Polar Bears Website • Simple Single File HTML Project</p>
+  </footer>
+
+  <script>
+    const facts = [
+      "Polar bears have black skin under their fur.",
+      "They can smell seals from very far away.",
+      "Polar bears are strong swimmers.",
+      "Sea ice is very important to their survival."
+    ];
+
+    let i = 0;
+    setInterval(() => {
+      i = (i + 1) % facts.length;
+      document.getElementById("factBox").textContent = facts[i];
+    }, 2500);
+  </script>
+
+</body>
+</html>
